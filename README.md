@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Akshay Pol!
 
-### 🔐 Cybersecurity Professional | SOC Operations | SIEM Engineering | Detection Engineering
+### 🛡️ Cybersecurity Senior Analyst | SOC | SIEM | Detection Engineering
 
 Welcome to my GitHub profile!
 
@@ -10,48 +10,104 @@ I am a cybersecurity professional with **8 years of
 experience in Security Operations Center (SOC)
 operations and SIEM engineering**.
 
-My professional background focuses on security
-monitoring, threat detection, security incident
-investigation, and improving the effectiveness
-of security operations.
+My professional background includes security
+monitoring, threat detection, incident investigation,
+and supporting enterprise security operations.
 
-Over the years, I have developed practical experience
-working with security monitoring technologies,
-analyzing security events, investigating potential
-threats, and supporting security operations.
+My areas of focus include:
 
-I have a strong interest in **Detection Engineering,
-Threat Hunting, and SIEM Query Development**,
-particularly using **Kusto Query Language (KQL)**
-and **Splunk Search Processing Language (SPL)**.
+- Security Operations Center (SOC)
+- SIEM Engineering and Security Monitoring
+- Endpoint Detection and Response (EDR)
+- Extended Detection and Response (XDR)
+- Email Security and Phishing Analysis
+- Threat Intelligence and IOC Enrichment
+- Security Incident Triage and Investigation
+- Threat Hunting and Detection Engineering
+- KQL and SPL Query Development
 
-Through this GitHub profile, I aim to showcase my
-technical knowledge, document hands-on detection
-engineering work, and share reusable cybersecurity
-queries and investigation techniques.
+I am passionate about understanding attacker
+behaviors, investigating security threats,
+improving detection capabilities, and building
+reusable security investigation queries.
 
----
-
-## 🛡️ Areas of Expertise
-
-- 🔍 Security Operations Center (SOC)
-- 🛡️ SIEM Engineering & Security Monitoring
-- 🚨 Security Incident Investigation
-- 🎯 Threat Detection & Threat Hunting
-- 📊 Security Log Analysis & Correlation
-- 💻 KQL Query Development
-- 🔎 SPL Query Development
-- ⚙️ Security Detection Use Case Development
-- 📚 Cybersecurity Research & Continuous Learning
+Through this GitHub profile, I aim to document
+my technical knowledge, showcase hands-on work,
+and share practical cybersecurity learning.
 
 ---
 
-## 🛠️ Technologies & Tools
+## 🛠️ Technical Expertise
 
-### SIEM & Security Platforms
+### 🔍 SOC Operations & Incident Investigation
+
+- Security event monitoring and analysis
+- Security alert triage and investigation
+- Incident identification and escalation
+- Security log analysis and correlation
+- Threat investigation and root cause analysis
+- Investigation documentation and reporting
+
+### 📊 SIEM Engineering & Detection Development
+
+- SIEM monitoring and investigation
+- Security detection use case development
+- KQL and SPL query development
+- Security event correlation
+- Detection logic analysis and tuning
+- Threat-hunting query development
+
+### 💻 EDR / XDR Security
+
+- Endpoint security monitoring
+- Suspicious process investigation
+- Endpoint telemetry analysis
+- Malware-related alert investigation
+- Suspicious PowerShell activity analysis
+- Endpoint threat-hunting concepts
+- Cross-domain security investigation
+
+### 📧 Email Security
+
+- Phishing email investigation
+- Suspicious URL and attachment analysis
+- Email header analysis
+- Sender authentication concepts
+- SPF, DKIM, and DMARC analysis
+- Business Email Compromise (BEC) awareness
+- Email threat detection and investigation
+
+### 🌐 Threat Intelligence & IOC Enrichment
+
+- IP address reputation analysis
+- Domain and URL investigation
+- File hash analysis
+- Indicator of Compromise (IOC) enrichment
+- Threat intelligence correlation
+- MITRE ATT&CK technique mapping
+- Threat context analysis
+
+### 🎯 Threat Hunting & Detection Engineering
+
+- Hypothesis-driven threat hunting
+- Suspicious authentication analysis
+- Endpoint and identity-based investigations
+- Detection query development
+- Behavioral detection concepts
+- False-positive analysis
+- Detection improvement and documentation
+
+---
+
+## 🔧 Technologies & Security Platforms
+
+### SIEM Platforms
 - Microsoft Sentinel
-- Microsoft Defender XDR
 - Splunk
+
+### Endpoint & XDR
+- Microsoft Defender XDR
+- EDR and endpoint security technologies
 
 ### Query Languages
 - Kusto Query Language (KQL)
@@ -59,52 +115,54 @@ queries and investigation techniques.
 
 ### Security Frameworks
 - MITRE ATT&CK
-- Detection Engineering Concepts
-- Security Incident Investigation Methodologies
+- Incident Response Lifecycle
+- Detection Engineering Methodologies
 
 ---
 
 ## 🔬 Detection Engineering Lab
 
 This GitHub profile serves as my personal
-**Detection Engineering Lab**, where I document
-and share cybersecurity knowledge.
+cybersecurity research and detection engineering lab.
 
-### What You'll Find Here
+Here, I document:
 
-✅ KQL detection and investigation queries
-
-✅ SPL security monitoring and investigation searches
-
-✅ Threat-hunting use cases
-
-✅ Security detection logic and explanations
-
-✅ Practical SIEM engineering concepts
-
-✅ Detection engineering learning projects
+- 🔍 KQL security detection queries
+- 📊 SPL investigation searches
+- 🛡️ SIEM detection use cases
+- 💻 EDR/XDR investigation queries
+- 📧 Email security investigation techniques
+- 🌐 IOC enrichment methodologies
+- 🚨 Incident investigation workflows
+- 🎯 Threat-hunting techniques
+- 📚 Cybersecurity learning projects
 
 ---
 
-## 📂 Featured Repositories
+## 📂 Featured Projects
 
 ### 🔍 KQL Detection Engineering Library
 
 A collection of KQL queries focused on:
 
 - Authentication security
-- Endpoint security
+- Endpoint investigations
 - Threat hunting
-- Security incident investigation
+- Email security
+- Incident investigation
 - Detection engineering
 
-**[Explore My KQL Repository](https://github.com/Detection-Engineering-Lab/KQL)**
+[Explore My KQL Repository](https://github.com/Detection-Engineering-Lab/KQL)
 
-### 🔎 SPL Detection Engineering Library
+### 📊 SPL Detection Engineering Library
 
-A collection of SPL queries for Splunk-based
-security monitoring, investigation, and
-threat detection.
+A collection of Splunk SPL queries for:
+
+- Security event monitoring
+- Suspicious authentication activity
+- Threat hunting
+- Security incident investigation
+- Detection use case development
 
 *Coming Soon*
 
@@ -112,45 +170,42 @@ threat detection.
 
 ## 🎯 Professional Interests
 
-I am particularly interested in:
-
-- Developing effective security detections
-- Improving SIEM monitoring capabilities
-- Building reusable KQL and SPL query libraries
-- Exploring advanced threat-hunting techniques
-- Understanding attacker behaviors through
-  MITRE ATT&CK
-- Continuously improving detection engineering
-  methodologies
+- Advanced threat detection
+- Detection engineering
+- SIEM use case development
+- Security automation
+- Threat intelligence
+- Endpoint and identity security
+- Email threat analysis
+- Continuous security improvement
 
 ---
 
-## 📚 My Learning Philosophy
+## 📚 My Approach
 
-Cybersecurity is a continuously evolving field.
+I believe effective cybersecurity requires
+continuous learning, practical investigation,
+and a strong understanding of attacker behavior.
 
-I believe in strengthening technical expertise
-through practical investigation, hands-on
-experimentation, knowledge sharing, and
-continuous learning.
-
-This GitHub profile represents my journey
-of documenting practical experience and
-exploring new detection engineering techniques.
+My goal is to improve detection capabilities,
+develop reusable investigation techniques,
+and share technical knowledge with the
+cybersecurity community.
 
 ---
 
 ## ⚠️ Disclaimer
 
-The content shared in this repository is intended
-for educational purposes, personal research,
-and cybersecurity knowledge sharing.
+This GitHub profile is maintained for personal
+learning, technical documentation, and
+cybersecurity knowledge sharing.
 
-Queries and examples are shared only when
-appropriate for public distribution and must
-not contain confidential client information,
-sensitive organizational data, or proprietary
-security configurations.
+All published examples should be sanitized,
+synthetic, or explicitly approved for public use.
+
+No confidential organizational information,
+client data, credentials, or proprietary
+security configurations are intended to be shared.
 
 ---
 

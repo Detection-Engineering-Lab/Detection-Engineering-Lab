@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Akshay Pol!
 
-### 🛡️ Cybersecurity Senior Analyst | SOC | SIEM | Detection Engineering
+### 🛡️ SOC | SIEM | EDR/XDR | Email Security | Threat Intelligence | IOC Enrichment | Incident Response | Detection Engineering | KQL | SPL
 
 Welcome to my GitHub profile!
 

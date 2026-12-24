@@ -1,6 +1,10 @@
 # 👋 Hi, I'm Akshay Pol!
 
-### 🛡️ SOC | SIEM | EDR/XDR | Email Security | Threat Intelligence | IOC Enrichment | Incident Response | Detection Engineering | KQL | SPL
+### 🛡️ Cybersecurity Senior Analyst | 8 Years of Experience
+
+**SOC Operations • SIEM Engineering • EDR/XDR •
+Email Security • Threat Intelligence • IOC Enrichment •
+Incident Response • Threat Hunting • Detection Engineering**
 
 Welcome to my GitHub profile!
 
@@ -139,20 +143,21 @@ Here, I document:
 
 ---
 
-## 📂 Featured Projects
+## 🚀 Featured Projects
 
 ### 🔍 KQL Detection Engineering Library
 
-A collection of KQL queries focused on:
+A growing collection of KQL queries covering:
 
+- SOC investigations
+- SIEM detection engineering
+- EDR/XDR threat hunting
+- Email security investigations
+- IOC enrichment
 - Authentication security
-- Endpoint investigations
-- Threat hunting
-- Email security
 - Incident investigation
-- Detection engineering
 
-[Explore My KQL Repository](https://github.com/Detection-Engineering-Lab/KQL)
+🔗 [Explore My KQL Repository](https://github.com/Detection-Engineering-Lab/KQL-Detection-Library)
 
 ### 📊 SPL Detection Engineering Library
 
